@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/edge-ts-sliding-rate-limiter",
+  "version": "1.0.0",
+  "description": "Sub-millisecond sliding-window rate limiter & IETF RateLimit header generator.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
